@@ -1,0 +1,5 @@
+{"ts": "2026-11-29T23:18:49.474Z", "event": "server.start", "services": [], "admin": "0.0.0.0:8082", "rules": 0, "default_policy": "allow", "auth": "token"}
+{"ts": "2026-11-29T23:18:49.606Z", "event": "admin.auth_fail", "remote": "127.0.0.1", "method": "GET", "path": "/rules", "reason": "відсутній або хибний X-Admin-Token"}
+{"ts": "2026-11-29T23:18:49.667Z", "event": "admin.auth_fail", "remote": "127.0.0.1", "method": "GET", "path": "/rules", "reason": "відсутній або хибний X-Admin-Token"}
+{"ts": "2026-11-29T23:18:49.728Z", "event": "admin.rule_add", "remote": "127.0.0.1", "rule_id": 1, "rule": {"id": 1, "action": "deny", "src_ip_cidr": "0.0.0.0/0", "dst_ip_cidr": "10.0.0.0/8", "src_port": 0, "dst_port": 22, "proto": "TCP", "direction": "any", "priority": 10, "enabled": true, "comment": "заборона SSH у 10.0.0.0/8", "hits": 0}}
+{"ts": "2026-11-29T23:18:50.302Z", "event": "server.stop"}
