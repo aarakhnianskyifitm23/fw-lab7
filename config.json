@@ -1,0 +1,14 @@
+{
+  "default_policy": "allow",
+  "admin": {"host": "127.0.0.1", "port": 8081, "token": ""},
+  "logging": {"path": "logs/events.jsonl", "max_bytes": 1048576, "backups": 5, "log_allowed": true},
+  "rules_file": "rules.json",
+  "services": [
+    {"name": "web", "proto": "TCP", "listen_host": "0.0.0.0", "listen_port": 8080, "target_host": "127.0.0.1", "target_port": 9000},
+    {"name": "web2", "proto": "TCP", "listen_host": "0.0.0.0", "listen_port": 8090, "target_host": "127.0.0.1", "target_port": 9000},
+    {"name": "web3", "proto": "TCP", "listen_host": "0.0.0.0", "listen_port": 8100, "target_host": "127.0.0.1", "target_port": 9000},
+    {"name": "web4", "proto": "TCP", "listen_host": "0.0.0.0", "listen_port": 8110, "target_host": "127.0.0.1", "target_port": 9000},
+    {"name": "dns-echo", "proto": "UDP", "listen_host": "0.0.0.0", "listen_port": 5300, "target_host": "127.0.0.1", "target_port": 9001}
+  ],
+  "rules": []
+}
