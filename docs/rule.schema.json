@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Правило брандмауера",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["action"],
+  "properties": {
+    "id": {"type": "integer", "minimum": 1, "description": "Присвоюється службою; змінювати не можна"},
+    "action": {"enum": ["allow", "deny"]},
+    "src_ip_cidr": {"type": "string", "default": "0.0.0.0/0", "description": "IPv4/IPv6 адреса або мережа CIDR; any = будь-яка"},
+    "dst_ip_cidr": {"type": "string", "default": "0.0.0.0/0"},
+    "src_port": {"type": "integer", "minimum": 0, "maximum": 65535, "default": 0, "description": "0 = будь-який"},
+    "dst_port": {"type": "integer", "minimum": 0, "maximum": 65535, "default": 0, "description": "0 = будь-який"},
+    "proto": {"enum": ["TCP", "UDP"], "default": "TCP"},
+    "direction": {"enum": ["in", "out", "any"], "default": "any", "description": "in - клієнт -> служба; out - служба -> цільовий сервер"},
+    "priority": {"type": "integer", "minimum": 0, "maximum": 100000, "default": 100, "description": "менше число = вищий пріоритет"},
+    "enabled": {"type": "boolean", "default": true},
+    "comment": {"type": "string", "maxLength": 200, "default": ""}
+  }
+}
