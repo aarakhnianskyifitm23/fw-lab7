@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "rules": [
+    {"id": 1, "action": "deny",  "src_ip_cidr": "10.0.0.0/8",  "proto": "TCP", "priority": 10, "comment": "заборона мережі 10/8"},
+    {"id": 2, "action": "deny",  "src_ip_cidr": "10.0.0.0/8",  "proto": "TCP", "priority": 20, "comment": "дублікат правила 1"},
+    {"id": 3, "action": "allow", "src_ip_cidr": "10.1.0.0/16", "proto": "TCP", "priority": 10, "comment": "виняток із тим самим пріоритетом"},
+    {"id": 4, "action": "allow", "dst_ip_cidr": "192.168.0.0/16", "dst_port": 443, "proto": "TCP", "priority": 5, "comment": "дозвіл HTTPS"}
+  ]
+}

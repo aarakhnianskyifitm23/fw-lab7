@@ -1,0 +1,7 @@
+{
+  "default_policy": "allow",
+  "admin": {"host": "0.0.0.0", "port": 8082, "token": "demo-token-lab7"},
+  "logging": {"path": "../logs/remote_events.jsonl"},
+  "rules_file": "../rules_remote.json",
+  "services": []
+}
